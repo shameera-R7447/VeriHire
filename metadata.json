@@ -1,0 +1,6 @@
+{
+  "name": "VeriHire",
+  "description": "Fake job and recruitment scam detection platform. Verify before you apply, search company records, report suspicious job offers, and stay safe from recruitment fraud.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
